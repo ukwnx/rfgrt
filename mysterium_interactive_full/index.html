@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MYSTERIUM — Interactive Briefing</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Loader -->
+<div id="loader" class="stage">
+  <div class="card">
+    <img src="logo.svg" alt="Mysterium" class="logo">
+    <div class="loaderLine">LOADING 1-100</div>
+    <div class="sub">Preparing briefing for: <strong>Klyan Kejuan Thomas · Liam Perry</strong></div>
+    <div class="pulse"></div>
+  </div>
+</div>
+
+<!-- Typewriter "video" explainer overlay -->
+<div id="videoOverlay" class="stage hidden">
+  <div class="videoCard">
+    <img src="logo.svg" class="videoLogo" alt="">
+    <div id="videoText" class="videoText"></div>
+  </div>
+</div>
+
+<!-- Main interactive content (hidden until typewriter finishes) -->
+<main id="main" class="container hidden">
+  <header class="header">
+    <div class="brand"><img src="logo.svg" id="miniLogo"><div class="title">MYSTERIUM</div></div>
+    <div class="meta">CONFIDENTIAL</div>
+  </header>
+
+  <section id="interactive" class="panel">
+    <h1>Interactive Brief</h1>
+    <p class="lead">This experience uses chance to create unpredictable pathways. Make choices to proceed.</p>
+    <div id="puzzleArea"></div>
+    <div class="controls">
+      <button id="showIP" class="btn ghost">Show My IP & Location</button>
+    </div>
+    <div id="scanLog" class="scanLog"></div>
+  </section>
+
+  <aside id="ipPanel" class="panel small hidden">
+    <h3>Your connection</h3>
+    <p><strong>IP:</strong> <span id="ipAddr">—</span></p>
+    <p><strong>Location:</strong> <span id="ipLoc">—</span></p>
+    <p><strong>ISP / ASN:</strong> <span id="ipOrg">—</span></p>
+  </aside>
+
+  <footer class="panel small">
+    <p class="muted small">Prepared for Klyan Kejuan Thomas & Liam Perry. Confidential.</p>
+  </footer>
+</main>
+
+<!-- Background audio -->
+<audio id="ambient" src="ambient.mp3" autoplay loop></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
